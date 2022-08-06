@@ -1,1 +1,5 @@
-Welcome to the IntoHistory wiki!
+# Convention
+
+## [Swift Code Convention]()
+
+## [Commit Convention]()
