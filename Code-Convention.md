@@ -359,7 +359,7 @@ extension Image: ViewModifier {
      이미지에 사용하면 이미지를 SafeArea를 무시하고 배경에 꽉 차게 만들어 줍니다
     
      **Example**
-```
+    ```
 
     Image("imageName").backgroundImage()
     ```
@@ -375,7 +375,8 @@ extension Image: ViewModifier {
 ```
 - 여러 줄 문서화 주석 사용시 아래와 같이 퀵헬프를 사용할 수 있다.
 
-![](https://i.imgur.com/9ZnIYov.png)
+<img width="505" alt="스크린샷 2022-08-04 21 30 15" src="https://user-images.githubusercontent.com/81027256/183239280-89cf88c5-90e8-4840-9a48-be8f8c3c1cb1.png">
+
 
 ## 프로그래밍 권장사항
 
