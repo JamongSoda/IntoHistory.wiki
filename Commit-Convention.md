@@ -1,3 +1,4 @@
+# Commit Rules
 - commit message는 **커밋타입: #이슈번호 제목** 의 형태로 작성한다.
   - ex) Feat:sparkles:: #12 Add Connect API class
 - 제목은 50자 이내로 작성하며, 변경사항이 무엇인지 명확하게 작성한다.
@@ -8,6 +9,7 @@
 - 본문을 여러 줄로 작성할 때에는 `-`로 구분하며, 본문의 한 줄은 최대 72자 이내로 작성한다.
 - 타입의 첫 글자는 반드시 대문자로 작성하며, 타입의 뒤에 깃모지(:깃모지이름:)를 같이 사용한다.
 
+# Commit Message
 Commit Type | 설명 | 사용 예시 | 깃모지이름
 -- | -- | -- | --
 Feat✨ | 새로운 기능 추가 |   | sparkles
@@ -28,5 +30,3 @@ Revert⏪ | 특정 커밋의 반대 커밋을 올릴 때 | 특정 커밋의 기�
 Test✅ | 테스트 코드 추가, 테스트 코드 리팩토링 |   | white_check_mark
 !BREAKING CHANGE💥 | 커다란 API 변경의 경우 |   | boom
 !HOTFIX🚑 | 급하게 치명적인 버그를 고쳐야 하는 경우 |   | ambulance
-
-</figure>
