@@ -16,7 +16,6 @@ Feat✨ | 새로운 기능 추가 |   | sparkles
 Fix🐞 | 버그 수정 |   | beetle
 Docs📚 | 문서 수정 |   | books
 Style🎨 | 코드의 의미에 영향을 주지 않는 변경 사항 | 포매팅, 세미콜론 빠졌을 때, 공백 등 | art
-Del⚰️ | 쓸모 없는 코드 삭제 |   | coffin
 Comment💡 | 필요한 주석 추가 및 변경 |   | bulb
 Design📱 | 사용자 UI 디자인 변경 |   | iphone
 Resource👚 | 리소스 추가 및 변경 등 코드를 사용하지 않는 리소스에 대한 모든 것 | Asset 추가 등 | womans_clothes
