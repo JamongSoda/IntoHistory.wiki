@@ -21,12 +21,7 @@ Comment💡 | 필요한 주석 추가 및 변경 |   | bulb
 Design📱 | 사용자 UI 디자인 변경 |   | iphone
 Resource👚 | 리소스 추가 및 변경 등 코드를 사용하지 않는 리소스에 대한 모든 것 | Asset 추가 등 | womans_clothes
 Refactor♻️ | 코드 리팩토링 |   | recycle
-Rename📝 | 파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우 |   | Pencil
+Rename📝 | 파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우 |   | pencil
 Remove🔥 | 파일을 삭제하는 작업만 수행한 경우 |   | fire
-Perf🆙 | 성능을 향상시키기 위한 코드 변경 |   | up
-Build👷 | 빌드 시스템 또는 외부 종속성에 영향을 주는 변경사항 |   | construction_worker
 Chore🔧 | src 또는 테스트 파일을 수정하지 않는 기타 변경사항 |   | wrench
-Revert⏪ | 특정 커밋의 반대 커밋을 올릴 때 | 특정 커밋의 기록은 남기면서 커밋 전으로 돌릴 때 | rewind
-Test✅ | 테스트 코드 추가, 테스트 코드 리팩토링 |   | white_check_mark
-!BREAKING CHANGE💥 | 커다란 API 변경의 경우 |   | boom
 !HOTFIX🚑 | 급하게 치명적인 버그를 고쳐야 하는 경우 |   | ambulance
