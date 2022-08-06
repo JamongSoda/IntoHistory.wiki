@@ -304,7 +304,7 @@ var messages: Array<String>?
 var names: Dictionary<Int: String>?
 ```
 
-### 주석
+## 주석
 
 - 주석 내용을 입력할 때에는 `//` 뒤에 공백을 한 칸 입력한다.
 - `MARK: -`를 사용해서 연관된 코드를 구분짓고, `MARK: -` 구문 위와 아래에 공백을 넣는다.
@@ -333,7 +333,7 @@ override func menuButtonDidTap() {
 }
 ```
 
-#### 문서화 주석
+### 문서화 주석
 
 - 변수, 상수, 클래스, 메서드, 함수, 열거형 등을 설명할 경우 마크업 문법에 따라 주석을 작성하면 다른 프로그래머가 '퀵헬프'를 통해 해당 내용을 확인할 수 있다. (`command` + `option` + `/`)
 - 한 줄 문서화 주석은 `///`를 사용한다.
@@ -377,7 +377,7 @@ extension Image: ViewModifier {
 
 ![](https://i.imgur.com/9ZnIYov.png)
 
-### 프로그래밍 권장사항
+## 프로그래밍 권장사항
 
 - 가능하다면 변수를 정의할 때 초기화하도록 한다.
 
