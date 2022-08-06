@@ -1,5 +1,5 @@
 # Commit Rules
-- commit message는 **커밋타입: #이슈번호 제목** 의 형태로 작성한다.
+- commit message는 **커밋타입:깃모지이름:: #이슈번호 제목** 의 형태로 작성한다.
   - ex) Feat:sparkles:: #12 Add Connect API class
 - 제목은 50자 이내로 작성하며, 변경사항이 무엇인지 명확하게 작성한다.
 - 제목의 끝에는 마침표를 사용하지 않는다.
