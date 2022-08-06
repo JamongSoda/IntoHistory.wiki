@@ -10,9 +10,9 @@
 Commit Type | 설명 | 사용 예시 | 깃모지이름
 -- | -- | -- | --
 Feat✨ | 새로운 기능 추가 |   | sparkles
-Fix🐞 | 버그 수정 |   | Beetle
-Docs📚 | 문서 수정 |   | Books
-Style🎨 | 코드의 의미에 영향을 주지 않는 변경 사항 | 포매팅, 세미콜론 빠졌을 때, 공백 등 | Art
+Fix🐞 | 버그 수정 |   | beetle
+Docs📚 | 문서 수정 |   | books
+Style🎨 | 코드의 의미에 영향을 주지 않는 변경 사항 | 포매팅, 세미콜론 빠졌을 때, 공백 등 | art
 Del⚰️ | 쓸모 없는 코드 삭제 |   | coffin
 Comment💡 | 필요한 주석 추가 및 변경 |   | bulb
 Design📱 | 사용자 UI 디자인 변경 |   | iphone
