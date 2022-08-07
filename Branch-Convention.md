@@ -6,7 +6,7 @@
 
 - `view` 브랜치는 각각의 view 브랜치를 의미하고, `work` 브랜치는 각각의 task를 실제로 행하는 브랜치를 의미한다.
   - `view` 브랜치: `mainview`, `secondview` 브랜치 등등..
-  - `work` 브랜치: `feat/13-login`, `fix/27-button_not_working_bug` 브랜치 등등..
+  - `work` 브랜치: `feat/13-login`, `fix/27-login_not_working_bug` 브랜치 등등..
 
 - 모든 브랜치의 이름에는 알파벳 소문자만 사용한다. 단, work 브랜치의 경우 이슈 번호를 표기할 때만 숫자를 사용한다.
 
