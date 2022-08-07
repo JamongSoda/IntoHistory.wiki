@@ -16,4 +16,4 @@ git config --global commit.template .gitmessage
 
 ## [Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)
 
-## [Branch Convention]()
+## [Branch Convention](https://github.com/JamongSoda/IntoHistory/wiki/Branch-Convention)
