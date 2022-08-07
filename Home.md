@@ -17,3 +17,9 @@ git config --global commit.template .gitmessage
 ## [Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)
 
 ## [Branch Convention](https://github.com/JamongSoda/IntoHistory/wiki/Branch-Convention)
+
+## [Issue Convention](https://github.com/JamongSoda/IntoHistory/wiki/Issue-Convention)
+
+## [Pull Request Convention](https://github.com/JamongSoda/IntoHistory/wiki/Pull-Request-Convention)
+
+## [Code Review Convention](https://github.com/JamongSoda/IntoHistory/wiki/Code-Review-Convention)
