@@ -5,10 +5,10 @@
 git config --global commit.template .gitmessage
 ```
 - 위의 명령어 실행 후 `git commit`을 할 때는 아래와 같이 사용할 수 있음
-<img width="805" alt="스크린샷 2022-08-07 18 10 05" src="https://user-images.githubusercontent.com/81027256/183283881-0ad880ab-98d2-41d5-bdd7-6e75ec9f6c30.png">
-<img width="922" alt="스크린샷 2022-08-07 18 10 14" src="https://user-images.githubusercontent.com/81027256/183283886-24c09a4b-b729-4fb6-8f29-b16d760ffa17.png">
-<img width="922" alt="스크린샷 2022-08-07 18 11 12" src="https://user-images.githubusercontent.com/81027256/183283915-eb7a43ee-7dfd-4d40-935b-6bdfec5d6954.png">
-<img width="922" alt="스크린샷 2022-08-07 18 11 22" src="https://user-images.githubusercontent.com/81027256/183283924-546851f7-55e4-4835-9ddf-82479e252eec.png">
+<img width="802" alt="스크린샷 2022-08-07 18 10 05" src="https://user-images.githubusercontent.com/81027256/183284158-9ef715a0-4045-487b-8441-c3b8b2cf7547.png">
+<img width="922" alt="스크린샷 2022-08-07 18 10 14" src="https://user-images.githubusercontent.com/81027256/183284160-229ebf0e-d5f0-4353-8c58-7af44e0b0107.png">
+<img width="922" alt="스크린샷 2022-08-07 18 11 12" src="https://user-images.githubusercontent.com/81027256/183284179-438d0f7b-cbd9-4816-90de-57b1f94f8b2e.png">
+<img width="810" alt="스크린샷 2022-08-07 18 11 22" src="https://user-images.githubusercontent.com/81027256/183284284-d84b54ab-49f9-485d-9531-b1c5a3b5d92e.png">
 
 # Convention
 
