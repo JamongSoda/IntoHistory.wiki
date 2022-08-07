@@ -1,4 +1,4 @@
-- 브랜치는 `main`, `develop`, `view`, `work` 브랜치로 나눈다.
+- 브랜치는 크게 `main`, `develop`, `view`, `work` 4종류로 나뉜다.
 
 - `main` 브랜치에는 한 스프린트가 끝난 후에만 merge한다.
 
