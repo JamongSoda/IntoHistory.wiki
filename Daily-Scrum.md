@@ -16,8 +16,8 @@
 - 미뉴
   - Daily Scrum, Question 템플릿 추가
   - Wiki 수정
-  - json에 사용할 데이터 구조 정리
-  - numbers 데이터 구조 json에 맞게 재정제
+  - Eddy Supporting(json에 사용할 데이터 구조 정리)
+  - Eddy Supporting(numbers 데이터 구조 json에 맞게 재정제)
 - 에디
   - 내용
 - 브라운
