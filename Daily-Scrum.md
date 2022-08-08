@@ -14,11 +14,11 @@
 
 ## 어제까지 작업 상황 공유
 - 미뉴
-  - [ ] Daily Scrum, Question 템플릿 추가
-  - [ ] Wiki 수정
-  - [ ] Eddy Supporting (json에 사용할 데이터 구조 정리, numbers 데이터 구조 json에 맞게 재정제)
-  - [ ] 코어 데이터 구조 정리
-  - [ ] 코어 데이터 생성
+  - [ ] ~~Daily Scrum, Question 템플릿 추가~~ (추가 안하기로 함)
+  - [x] Wiki 수정 (추가 수정 필요)
+  - [x] Eddy Supporting (json에 사용할 데이터 구조 정리, numbers 데이터 구조 json에 맞게 재정제)
+  - [ ] 코어 데이터 구조 정리 (UserDefaults로 변경 고려 중)
+  - [ ] 코어 데이터 생성 (UserDefaults로 변경 고려 중)
 - 에디
   - [ ] 데이터 Json파일 변환
   - [ ] json 데이터 구조 정리
