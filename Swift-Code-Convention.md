@@ -156,13 +156,14 @@ var show: Bool
 
 ## 열거형
 
+- enum의 이름에는 `PascalCase(UpperCamelCase)`를 사용한다.
 - enum의 각 case에는 `camelCase(lowerCamelCase)`를 사용한다.
 
 ```swift
 enum Color {
-    case Red
-    case Green
-    case Blue
+    case red
+    case green
+    case blue
 }
 ```
 
