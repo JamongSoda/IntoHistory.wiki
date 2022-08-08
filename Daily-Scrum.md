@@ -9,6 +9,39 @@
 # Daily Scrum
 
 <details>
+<summary>2022.08.09(화)</summary>
+<div markdown="1">
+
+## 어제까지 작업 상황 공유
+- 미뉴
+  - 내용
+- 에디
+  - 내용
+- 브라운
+  - 내용
+- 노엘
+  - 내용
+
+## 오늘 할 일
+- 미뉴
+  - 내용
+- 에디
+  - 내용
+- 브라운
+  - 내용
+- 노엘
+  - 내용
+
+## ETC (TMI, 참고 사항 등)
+- 미뉴: 
+- 에디: 
+- 브라운: 
+- 노엘: 
+
+</div>
+</details>
+
+<details>
 <summary>2022.08.08(월)</summary>
 <div markdown="1">
 
