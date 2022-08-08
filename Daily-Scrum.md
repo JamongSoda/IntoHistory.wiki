@@ -31,7 +31,7 @@
 
 ## 오늘 할 일
 - 미뉴
-  - 내용
+  - Eddy Supporting (FileManager)
 - 에디
   - 내용
 - 브라운
