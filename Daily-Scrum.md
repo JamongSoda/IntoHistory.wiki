@@ -2,7 +2,7 @@
 
 ## 어제까지 작업 상황 공유
 - 미뉴
-  - 나라사랑의 길 좌표 추가
+  - 독립기념관_나라사랑역사의길 좌표 추가
   - Issue Template, Pull Request Template 추가
   - Issue Convention, Branch Convention, Pull Request Convention, Code Review Convention 추가
 - 에디
