@@ -1,7 +1,7 @@
 # 2022.08.08(월)
 
 ## 어제까지 작업 상황 공유
-- 미뉴: 나라사랑의 길 좌표 추가
+- 미뉴: 나라사랑의 길 좌표 추가, Issue Convention, Branch Convention, Pull Request Convention, Issue Template, Pull Request Template, Code Review Convention 추가
 - 에디:
 - 브라운:
 - 노엘:
