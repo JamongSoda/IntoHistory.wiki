@@ -14,7 +14,7 @@
 
 ## 어제까지 작업 상황 공유
 - 미뉴
-  - [ ] ~~Daily Scrum, Question 템플릿 추가~~ (Daily Scrum은 Wiki에서 계속 진행, Question은 템플릿 추가하지 않고 필요할 때 질문할 수 있도록 합니다)
+  - [ ] ~~Daily Scrum, Question 템플릿 추가~~ (Daily Scrum은 Wiki에서 계속 진행, Question은 템플릿 추가하지 않고 필요할 때 질문)
   - [x] Wiki 수정 (추가 수정 필요)
   - [x] Eddy Supporting (json에 사용할 데이터 구조 정리, numbers 데이터 구조 json에 맞게 재정제)
   - [ ] 코어 데이터 구조 정리 (UserDefaults로 변경 고려 중)
