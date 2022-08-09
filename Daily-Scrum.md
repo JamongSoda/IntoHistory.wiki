@@ -15,7 +15,7 @@
 ## 어제까지 작업 상황 공유
 - 미뉴
   - [ ] Eddy Supporting (FileManager)
-  - [ ] course_json 파일 수정 (pin 부분)
+  - [x] course_json 파일 수정 (pin 부분)
 - 에디
   - [ ] 지도api를 알아보자
   - [ ] 파읾매니저를 알아보자
