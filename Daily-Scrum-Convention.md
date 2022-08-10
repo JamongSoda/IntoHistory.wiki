@@ -1,5 +1,3 @@
-# Daily Scrum Convention
-
 - Daily Scrum은 전날까지의 작업 상황 공유 및 오늘 할 일에 대한 공유를 위함이다. (누군가를 다그치기 위함이 아님)
 - Daily Scrum은 작업 관련 내용을 가볍지만 자세하게 작성한다.
 - Daily Scrum은 반드시 **오전 10시 이전**까지 작성 완료를 원칙으로 한다.
