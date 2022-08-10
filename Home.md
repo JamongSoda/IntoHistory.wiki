@@ -1,25 +1,9 @@
-# 필수 사항
-
-- 프로젝트를 처음 Clone 받으면 반드시 터미널 상에서 프로젝트 경로로 들어가서 아래의 명령어를 사용하여 `.gitmessage` 사용할 수 있도록 해야함
-```shell
-git config --global commit.template .gitmessage
-```
-- 위의 명령어 실행 후 `git commit`을 할 때는 아래와 같이 사용할 수 있음
-<img width="802" alt="스크린샷 2022-08-07 18 10 05" src="https://user-images.githubusercontent.com/81027256/183284158-9ef715a0-4045-487b-8441-c3b8b2cf7547.png">
-<img width="922" alt="스크린샷 2022-08-07 18 10 14" src="https://user-images.githubusercontent.com/81027256/183284160-229ebf0e-d5f0-4353-8c58-7af44e0b0107.png">
-<img width="922" alt="스크린샷 2022-08-07 18 11 12" src="https://user-images.githubusercontent.com/81027256/183284179-438d0f7b-cbd9-4816-90de-57b1f94f8b2e.png">
-<img width="810" alt="스크린샷 2022-08-07 18 11 22" src="https://user-images.githubusercontent.com/81027256/183284284-d84b54ab-49f9-485d-9531-b1c5a3b5d92e.png">
-
-# Convention
-
-## [Swift Code Convention](https://github.com/JamongSoda/IntoHistory/wiki/Swift-Code-Convention)
-
-## [Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)
-
-## [Branch Convention](https://github.com/JamongSoda/IntoHistory/wiki/Branch-Convention)
-
-## [Issue Convention](https://github.com/JamongSoda/IntoHistory/wiki/Issue-Convention)
-
-## [Pull Request Convention](https://github.com/JamongSoda/IntoHistory/wiki/Pull-Request-Convention)
-
-## [Code Review Convention](https://github.com/JamongSoda/IntoHistory/wiki/Code-Review-Convention)
+|No.|제목|설명|
+|-|-|-|
+|1|[!!!필독](https://github.com/JamongSoda/IntoHistory/wiki/!!!%ED%95%84%EB%8F%85)|프로젝트 시작 전 반드시 읽고 따라해주세요.|
+|2|[Swift Code Convention](https://github.com/JamongSoda/IntoHistory/wiki/Swift-Code-Convention)|코드에 관한 컨벤션입니다.|
+|3|[Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|
+|4|[Branch Convention](https://github.com/JamongSoda/IntoHistory/wiki/Branch-Convention)|브랜치에 관한 컨벤션입니다.|
+|5|[Issue Convention](https://github.com/JamongSoda/IntoHistory/wiki/Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|
+|6|[Pull Request Convention](https://github.com/JamongSoda/IntoHistory/wiki/Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|
+|7|[Code Review Convention](https://github.com/JamongSoda/IntoHistory/wiki/Code-Review-Convention)|코드 리뷰 문화에 관한 컨벤션입니다.|
