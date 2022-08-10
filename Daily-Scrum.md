@@ -14,7 +14,7 @@
 
 ## 어제까지 작업 상황 공유
 - 미뉴
-  - [ ] Eddy Supporting (FileManager)
+  - [x] Eddy Supporting (FileManager)
   - [x] course_json 파일 수정 (pin 부분)
   - [x] 호국선열 목록 뷰 만들기 (In Progress)
 - 에디
