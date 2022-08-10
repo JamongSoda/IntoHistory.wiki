@@ -1,6 +1,6 @@
 |No.|제목|설명|
 |-|-|-|
-|1|[!!!필독](https://github.com/JamongSoda/IntoHistory/wiki/!!!%ED%95%84%EB%8F%85)|프로젝트 시작 전 반드시 읽고 따라해주세요.|
+|1|[!!!필독](https://github.com/JamongSoda/IntoHistory/wiki/!!!%ED%95%84%EB%8F%85)|레포지토리 클론 직후 반드시 읽고 따라해주세요.|
 |2|[Swift Code Convention](https://github.com/JamongSoda/IntoHistory/wiki/Swift-Code-Convention)|코드에 관한 컨벤션입니다.|
 |3|[Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|
 |4|[Branch Convention](https://github.com/JamongSoda/IntoHistory/wiki/Branch-Convention)|브랜치에 관한 컨벤션입니다.|
