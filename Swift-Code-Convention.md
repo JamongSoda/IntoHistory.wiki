@@ -174,6 +174,9 @@ enum Color {
   - `arr`: Array
   - `dict`: Dictionary
   - `btn`: Button
+  - `navi`: Navigation
+    - ex) `naviBar`: NavigationBar
+  - `vc`: ViewController
 
 ✅ Preferred
 
