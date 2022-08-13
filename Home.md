@@ -8,3 +8,4 @@
 |6|[Commit Convention](https://github.com/JamongSoda/IntoHistory/wiki/Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|
 |7|[Pull Request Convention](https://github.com/JamongSoda/IntoHistory/wiki/Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|
 |8|[Code Review Convention](https://github.com/JamongSoda/IntoHistory/wiki/Code-Review-Convention)|코드 리뷰 문화에 관한 컨벤션입니다.|
+|9|[ViewController Convention](https://github.com/JamongSoda/IntoHistory/wiki/ViewController-Convention)|뷰컨트롤러 작성방법에 대한 컨벤션입니다.|
