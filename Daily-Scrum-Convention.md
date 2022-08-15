@@ -7,7 +7,7 @@
 # Daily Scrum
 
 <details>
-<summary>2022.08.05(월)</summary>
+<summary>2022.08.15(월)</summary>
 <div markdown="1">
 
 ## 어제까지 작업 상황 공유
